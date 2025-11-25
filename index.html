@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ecommerce page</title>
+    <script>
+     URL=" https://dummyjson.com/products"
+    fetch(URL)
+    .then(data=>data.json()) //json
+    .then(data=>console.log(data.products)) //object
+    .then(data=>console.log(data)) //array
+    document.getElementById("demo").innerHTML=document.write("fetching data from API")
+    </script>
+</head>
+<body>
+    <p id="demo"></p>
+</body>
+</html>
